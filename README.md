@@ -1,0 +1,1 @@
+# mini-autorizador-vr-technical-case
