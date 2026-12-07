@@ -1,4 +1,4 @@
-package com.vr.mini_autorizador;
+package com.vr.miniautorizador;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
